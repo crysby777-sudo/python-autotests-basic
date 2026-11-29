@@ -1,6 +1,5 @@
 import logging
 from idlelib import window
-
 from selenium import webdriver
 from selenium.webdriver import Remote
 from selenium.webdriver.chrome.options import Options as ChromeOptions

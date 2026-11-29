@@ -7,9 +7,8 @@ logging.config.fileConfig(lof_file_path)
 
 pytest_plugins = [
     'src.fixtures.base',
-    'src.fixtures.wite',
+    'src.fixtures.wite'
 ]
-
 
 def pytest_configure(config):
     allure_dir = config.getoption('--alluredir')
