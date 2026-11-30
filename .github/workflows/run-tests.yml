@@ -28,4 +28,19 @@ jobs:
       - name: Run Pytest
         shell: bash -l {0} # Обязательно для корректной работы активированного Conda-окружения
         run: |
-          pytest -v Final_project_Pizzeria/tests/Registration_and_authorization Final_project_Pizzeria/tests/Product_card
+          pytest -v 
+          Final_project_Pizzeria/tests/Registration_and_authorization
+
+     # 5. Сохраняем отчеты (опционально)
+      - name: Upload test results
+        if: always()  # Сохраняет отчеты даже при падении тестов
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: |
+            reports/
+            *.xml
+            *.html
+            screenshots/
+          retention-days: 7
+

@@ -61,7 +61,7 @@ class BasePage:
         current_url = self.driver.current_url
         return current_url
 
-    @allure.step("Выбор опции '{option_text}' в выпадающем списке")
+    @allure.step("Выбор опции в выпадающем списке")
     def select_options(self, locator: Locator, option_text: str):
         logging.info(f"Select option '{option_text}' for locator: {locator}")
         options = self.wait.until(EC.presence_of_element_located(locator))
