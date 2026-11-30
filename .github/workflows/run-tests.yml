@@ -29,4 +29,5 @@ jobs:
         shell: bash -l {0} # Обязательно для корректной работы активированного Conda-окружения
         run: |
           cd Final_project_Pizzeria/tests/Registration_and_authorization
+          cd Final_project_Pizzeria/tests/Product_card
           pytest -v
