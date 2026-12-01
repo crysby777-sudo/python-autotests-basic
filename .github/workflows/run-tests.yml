@@ -35,7 +35,7 @@ jobs:
      # 5. Сохраняем отчеты (опционально)
       - name: Upload test results
         if: always()  # Сохраняет отчеты даже при падении тестов
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: allure-results
           path: |
