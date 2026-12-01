@@ -37,11 +37,8 @@ jobs:
         if: always()  # Сохраняет отчеты даже при падении тестов
         uses: actions/upload-artifact@v4
         with:
-          name: test-results
+          name: allure-results
           path: |
-            reports/
-            *.xml
-            *.html
-            screenshots/
+            Final_project_Pizzeria/allure-results/
           retention-days: 7
 
